@@ -1,0 +1,19 @@
+# Build de proyecto
+build/
+
+# Archivos generados por Pico SDK
+*.uf2
+*.elf
+*.bin
+*.hex
+*.map
+*.dis
+
+# Compilación
+*.o
+*.a
+
+# Editor
+.cache/
+
+
